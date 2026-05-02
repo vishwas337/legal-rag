@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Data
+qdrant_local/
+data/raw/*.pdf
+data/chunks/
+
+# API keys
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
