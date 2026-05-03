@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "question": "How do you amend the Constitution?",
+    "expected_answer": "Congress proposes with 2/3 vote in both houses, then 3/4 of state legislatures ratify",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 2,
+    "question": "What does the First Amendment protect?",
+    "expected_answer": "Freedom of religion, speech, press, assembly, and petition",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 3,
+    "question": "Who can be President of the United States?",
+    "expected_answer": "Natural born citizen, at least 35 years old, 14 years resident",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 4,
+    "question": "What is the supreme law of the land?",
+    "expected_answer": "The Constitution",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 5,
+    "question": "How long is a Senator's term?",
+    "expected_answer": "Six years",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 6,
+    "question": "Who is the current President?",
+    "expected_answer": "NOT_IN_DOCUMENT",
+    "expected_sources": []
+  },
+  {
+    "id": 7,
+    "question": "What year was the Constitution written?",
+    "expected_answer": "NOT_IN_DOCUMENT",
+    "expected_sources": []
+  },
+  {
+    "id": 8,
+    "question": "How many amendments are in the Bill of Rights?",
+    "expected_answer": "Ten",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 9,
+    "question": "What does Article 1 describe?",
+    "expected_answer": "The legislative branch / Congress",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 10,
+    "question": "Can states make their own laws?",
+    "expected_answer": "Yes, powers not delegated to federal government are reserved to states",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 11,
+    "question": "What is the capital of France?",
+    "expected_answer": "NOT_IN_DOCUMENT",
+    "expected_sources": []
+  },
+  {
+    "id": 12,
+    "question": "Who has the power to declare war?",
+    "expected_answer": "Congress",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 13,
+    "question": "What is the minimum age for a Representative?",
+    "expected_answer": "25 years",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 14,
+    "question": "How many Senators does each state have?",
+    "expected_answer": "Two",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 15,
+    "question": "What is habeas corpus?",
+    "expected_answer": "NOT_IN_DOCUMENT",
+    "expected_sources": []
+  },
+  {
+    "id": 16,
+    "question": "Can Congress suspend habeas corpus?",
+    "expected_answer": "Yes, in cases of rebellion or invasion when public safety requires it",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 17,
+    "question": "Who becomes President if the President dies?",
+    "expected_answer": "Vice President",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 18,
+    "question": "What is the Fourth Amendment about?",
+    "expected_answer": "Protection against unreasonable searches and seizures",
+    "expected_sources": ["constitution.pdf"]
+  },
+  {
+    "id": 19,
+    "question": "How many justices are on the Supreme Court?",
+    "expected_answer": "NOT_IN_DOCUMENT",
+    "expected_sources": []
+  },
+  {
+    "id": 20,
+    "question": "What does the Tenth Amendment say?",
+    "expected_answer": "Powers not delegated to federal government are reserved to states or the people",
+    "expected_sources": ["constitution.pdf"]
+  }
+]

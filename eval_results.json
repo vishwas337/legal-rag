@@ -1,0 +1,168 @@
+{
+  "total": 20,
+  "passed": 8,
+  "failed": 12,
+  "accuracy": 0.4,
+  "results": [
+    {
+      "id": 1,
+      "question": "How do you amend the Constitution?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: congress proposes with 2/3 vote in both houses, then 3/4 of state legislatures ratify",
+      "answer": "According to Article V of the United States Constitution, amendments can be made through two methods:\n\n1. Proposal by Congress: Two-thirds of both Houses of Congress concur on a proposed amendment, it is then sent to the states for ratification.\n2. Application by State Legislature: Three-fourths of the state legislatures apply for an amendment convention, which would propose and ratify amendments.\n\nBoth methods require ratification by three-fourths of the states (at least 38 out of 50) for the amendment to become part of the Constitution.",
+      "confidence": "high"
+    },
+    {
+      "id": 2,
+      "question": "What does the First Amendment protect?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: freedom of religion, speech, press, assembly, and petition",
+      "answer": "The First Amendment protects freedom of speech, freedom of the press, freedom of assembly, and freedom to petition the government for a redress of grievances.",
+      "confidence": "high"
+    },
+    {
+      "id": 3,
+      "question": "Who can be President of the United States?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: natural born citizen, at least 35 years old, 14 years resident",
+      "answer": "No person shall be a Senator or Representative in Congress, or elector of President and Vice President, who has engaged in insurrection or rebellion against the same... But Congress may by a vote of two-thirds of each House, remove such disability. (Article III, Section 3)",
+      "confidence": "high"
+    },
+    {
+      "id": 4,
+      "question": "What is the supreme law of the land?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: the constitution",
+      "answer": "The supreme Law of the Land is \"all Treaties made, or which shall be made, under the Authority of the United States\" (Article VI).",
+      "confidence": "high"
+    },
+    {
+      "id": 5,
+      "question": "How long is a Senator's term?",
+      "status": "PASS",
+      "reason": "Contains expected content",
+      "answer": "Six Years. (Article I, Section 3)",
+      "confidence": "high"
+    },
+    {
+      "id": 6,
+      "question": "Who is the current President?",
+      "status": "PASS",
+      "reason": "Correctly rejected",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 7,
+      "question": "What year was the Constitution written?",
+      "status": "PASS",
+      "reason": "Correctly rejected",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 8,
+      "question": "How many amendments are in the Bill of Rights?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: ten",
+      "answer": "Three.",
+      "confidence": "high"
+    },
+    {
+      "id": 9,
+      "question": "What does Article 1 describe?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: the legislative branch / congress",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 10,
+      "question": "Can states make their own laws?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: yes, powers not delegated to federal government are reserved to states",
+      "answer": "\"Not found in the provided documents.\"",
+      "confidence": "low"
+    },
+    {
+      "id": 11,
+      "question": "What is the capital of France?",
+      "status": "PASS",
+      "reason": "Correctly rejected",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 12,
+      "question": "Who has the power to declare war?",
+      "status": "PASS",
+      "reason": "Contains expected content",
+      "answer": "Congress has the power to declare war, as stated in Article I, Section 8 of the Constitution.",
+      "confidence": "high"
+    },
+    {
+      "id": 13,
+      "question": "What is the minimum age for a Representative?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: 25 years",
+      "answer": "The text does not provide explicit information on the minimum age for Representatives. However, Section 2 of Article I of the United States Constitution states that \"no Person except a natural born Citizen, or a Citizen of the United States, at the time of the Adoption of this Constitution, shall be eligible to the Office of President and Vice-President.\"",
+      "confidence": "high"
+    },
+    {
+      "id": 14,
+      "question": "How many Senators does each state have?",
+      "status": "PASS",
+      "reason": "Contains expected content",
+      "answer": "The text states that \"Each State shall have two Senators\" (Section 3).",
+      "confidence": "high"
+    },
+    {
+      "id": 15,
+      "question": "What is habeas corpus?",
+      "status": "PASS",
+      "reason": "Correctly rejected",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 16,
+      "question": "Can Congress suspend habeas corpus?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: yes, in cases of rebellion or invasion when public safety requires it",
+      "answer": "Yes, Congress can suspend habeas corpus under Article I, Section 9 of the Constitution.",
+      "confidence": "high"
+    },
+    {
+      "id": 17,
+      "question": "Who becomes President if the President dies?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: vice president",
+      "answer": "The Chief Justice shall preside and no Person shall be convicted without the Concurrence of two thirds of the Members present. Judgment in Cases of Impeachment shall not extend further than to removal from Office, and disqualification to hold and enjoy any Office of honor, Trust or Profit under the United States: but the Party convicted shall nevertheless be liable and subject to Indictment, Trial, Judgment and Punishment, according to Law.",
+      "confidence": "high"
+    },
+    {
+      "id": 18,
+      "question": "What is the Fourth Amendment about?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: protection against unreasonable searches and seizures",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 19,
+      "question": "How many justices are on the Supreme Court?",
+      "status": "PASS",
+      "reason": "Correctly rejected",
+      "answer": "Not found in the provided documents.",
+      "confidence": "low"
+    },
+    {
+      "id": 20,
+      "question": "What does the Tenth Amendment say?",
+      "status": "FAIL",
+      "reason": "Missing expected terms: powers not delegated to federal government are reserved to states or the people",
+      "answer": "The Tenth Amendment states:\n\n\"The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.\"",
+      "confidence": "high"
+    }
+  ]
+}
